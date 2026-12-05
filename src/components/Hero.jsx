@@ -58,7 +58,7 @@ export default function Hero({ ready }) {
 
       {/* Soft wash at the top for the names, gentle shade at the foot */}
       <div
-        className="pointer-events-none absolute inset-x-0 top-0 h-[74%] bg-[linear-gradient(180deg,rgba(251,246,238,0.96)_0%,rgba(251,246,238,0.9)_38%,rgba(251,246,238,0.6)_58%,rgba(251,246,238,0)_100%)] md:hidden"
+        className="pointer-events-none absolute inset-x-0 top-0 h-[56%] bg-[linear-gradient(180deg,rgba(251,246,238,0.96)_0%,rgba(251,246,238,0.92)_55%,rgba(251,246,238,0.5)_78%,rgba(251,246,238,0)_100%)] md:hidden"
         aria-hidden="true"
       />
       <div
@@ -75,7 +75,7 @@ export default function Hero({ ready }) {
       />
 
       {/* Names */}
-      <div className="absolute inset-x-0 top-[13%] px-6 text-center sm:top-[15%] md:inset-y-0 md:left-[7%] md:right-auto md:top-0 md:flex md:items-center md:px-0 md:text-left lg:left-[9%]">
+      <div className="absolute inset-x-0 top-[calc(4rem+2svh)] px-6 text-center sm:top-[calc(4.5rem+4svh)] md:inset-y-0 md:left-[7%] md:right-auto md:top-0 md:flex md:items-center md:px-0 md:text-left lg:left-[9%]">
         <motion.div
           className="relative isolate"
           style={{ y: textY, opacity: textFade }}
@@ -85,7 +85,7 @@ export default function Hero({ ready }) {
         >
           {/* soft ivory glow behind the words so they never sit on busy photo */}
           <div
-            className="pointer-events-none absolute -inset-x-4 -bottom-10 -top-6 -z-10 rounded-[50%] bg-ivory/75 blur-2xl md:-inset-x-16"
+            className="pointer-events-none absolute -inset-x-4 -bottom-3 -top-4 -z-10 rounded-[50%] bg-ivory/70 blur-2xl md:-bottom-10 md:-top-6 md:-inset-x-16"
             aria-hidden="true"
           />
           <motion.p variants={item} className="eyebrow text-ink/75">
@@ -94,22 +94,22 @@ export default function Hero({ ready }) {
 
           <motion.h1
             variants={item}
-            className="mt-5 font-display text-[3.4rem] font-medium leading-[1] text-maroon-deep sm:text-7xl md:mt-6 md:text-[5.5rem] lg:text-[6.5rem]"
+            className="mt-3 font-display text-[3rem] font-medium leading-[1] text-maroon-deep sm:text-7xl md:mt-6 md:text-[5.5rem] lg:text-[6.5rem]"
           >
             <span className="block">
               <Name person={first} />
             </span>
-            <span className="amp amp-gold block text-[1.05em] leading-[1] md:pl-[0.6em]">&amp;</span>
+            <span className="amp amp-gold block text-[0.85em] leading-[0.95] md:text-[1.05em] md:leading-[1] md:pl-[0.6em]">&amp;</span>
             <span className="block">
               <Name person={second} />
             </span>
           </motion.h1>
 
-          <motion.p variants={item} className="mt-3 font-script text-[2.25rem] leading-tight text-maroon [text-shadow:0_1px_10px_rgba(251,246,238,0.9)] sm:text-[2.7rem]">
+          <motion.p variants={item} className="mt-1 font-script text-[2rem] leading-tight text-maroon md:mt-3 [text-shadow:0_1px_10px_rgba(251,246,238,0.9)] sm:text-[2.7rem]">
             {wedding.hero.line}
           </motion.p>
 
-          <motion.div variants={item} className="mt-5 flex items-center justify-center gap-3 md:justify-start">
+          <motion.div variants={item} className="mt-2 flex items-center justify-center gap-3 md:mt-5 md:justify-start">
             <span className="h-px w-8 bg-gold/70 sm:w-12 md:hidden" aria-hidden="true" />
             <span className="font-sans text-xs font-medium uppercase tracking-[0.38em] text-ink/85 [text-shadow:0_1px_8px_rgba(251,246,238,0.95)]">
               {wedding.location.city}
